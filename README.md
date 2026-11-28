@@ -2,6 +2,8 @@
 
 Standardised codes from Recommendation 20, mantained by UNECE.
 
+This is a frozen snapshot and is no longer updated automatically: it is generated from a committed copy of UNECE Recommendation 20 (Revision 17, 2021), so a new revision needs a manual download.
+
 ## Data
 
 Data comes from the Excel file, merging Annex I and Annex II/III. It doesn't include units marked as deprecated and removed.

@@ -80,5 +80,9 @@
   "collection": "reference-data",
   "has_solutions": [
     "logistics"
-  ]
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2024-05-15"
+  }
 }
