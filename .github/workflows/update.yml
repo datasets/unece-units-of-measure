@@ -19,11 +19,13 @@ jobs:
         run: |
           chmod +x gradlew
           ./gradlew clean generateData
+      - name: Check generated data before committing
+        uses: datasets/datapressr/.github/actions/data-gate@main
       - name: Commit and push changes
         run: |
           git config --global user.name "GitHub Action"
           git config --global user.email "actions@users.noreply.github.com"
-          git add -A
+          git add -- data/units-of-measure.csv data/levels.csv
           if git diff --cached --quiet; then
             echo "No changes to commit"
           else
