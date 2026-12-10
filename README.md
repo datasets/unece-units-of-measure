@@ -1,17 +1,17 @@
 <a className="gh-badge" href="https://datahub.io/core/unece-units-of-measure"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Standardised codes from Recommendation 20, mantained by UNECE.
+Unit codes, names, categories, symbols and conversion factors from UNECE Recommendation 20, Revision 17 (2021).
 
 This is a frozen snapshot and is no longer updated automatically: it is generated from a committed copy of UNECE Recommendation 20 (Revision 17, 2021), so a new revision needs a manual download.
 
 ## Data
 
-Data comes from the Excel file, merging Annex I and Annex II/III. It doesn't include units marked as deprecated and removed.
+The CSV is generated from the workbook’s `Annex II & Annex III` sheet. It preserves all status markers, including `D` and `X`, rather than filtering entries by status. Consult the recommendation before treating a listed code as current.
 
 ## Preparation
 
-* levels.csv is derived from the latest pdf available (Section VII) and explains the categories of the main dataset
-* From the Excel spreadsheet we have merged the two Annexes to have the sector and the codes in the same file, removing the symbol and conversion factor columns; entries marked as deprecated (D) or deleted (X) have been removed.
+* `data/levels.csv` is the companion table explaining the main file’s `LevelAndCategory` values.
+* The generator reads the committed 2021 workbook and retains names, descriptions, categories, symbols, conversion factors and status markers. A successful manual refresh must pass the shared data gate before the generated CSVs are committed.
 
 ## Usage via Jitpack
 Jitpack is a service that packages github repositories on-the-fly when you request an archive for the first time and the caches the result.

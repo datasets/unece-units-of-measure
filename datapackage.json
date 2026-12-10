@@ -1,6 +1,7 @@
 {
   "name": "unece-units-of-measure",
   "title": "UNECE Units of measure",
+  "description": "UNECE Recommendation 20 Revision 17 unit codes, names, categories, symbols and conversion factors. Frozen snapshot of the 2021 workbook, preserving its status markers.",
   "version": "17.0",
   "licenses": [
     {
