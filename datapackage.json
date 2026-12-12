@@ -1,7 +1,7 @@
 {
   "name": "unece-units-of-measure",
-  "title": "UNECE Units of measure",
-  "description": "UNECE Recommendation 20 Revision 17 unit codes, names, categories, symbols and conversion factors. Frozen snapshot of the 2021 workbook, preserving its status markers.",
+  "title": "Units of measure codes for trade (UNECE)",
+  "description": "More than 2,100 standard codes for units of measure, from the metre (MTR) and kilogram (KGM) to the dozen (DZN) and the piece (H87), used in trade documents and e-invoices; about 380 are marked deleted or deprecated. Codes, names, symbols, categories and conversion factors from UNECE Recommendation 20 (2021 revision).",
   "version": "17.0",
   "licenses": [
     {
