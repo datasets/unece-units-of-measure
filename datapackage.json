@@ -85,5 +85,81 @@
   "upkeep": {
     "mode": "frozen",
     "snapshot": "2024-05-15"
-  }
+  },
+  "views": [
+    {
+      "name": "status-markers",
+      "title": "380 of 2,136 UNECE unit codes carry a D or X status marker",
+      "description": "Unit-of-measure codes in UNECE Recommendation 20 (2021, Revision 17) by status marker: none, X (deleted) or D (deprecated), and one row with an unrecognised marker.",
+      "resources": [
+        "units-of-measure"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 200,
+        "transform": [
+          {
+            "calculate": "datum.Status == 'X' ? 'X marker' : datum.Status == 'D' ? 'D marker' : datum.Status == '' ? 'No marker' : 'Other'",
+            "as": "marker"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "count",
+                "as": "n"
+              }
+            ],
+            "groupby": [
+              "marker"
+            ]
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "marker",
+            "type": "nominal",
+            "sort": [
+              "No marker",
+              "X marker",
+              "D marker",
+              "Other"
+            ],
+            "axis": {
+              "title": null
+            }
+          },
+          "x": {
+            "field": "n",
+            "type": "quantitative",
+            "axis": {
+              "title": "Unit codes"
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "color": "#b45309"
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4
+            },
+            "encoding": {
+              "text": {
+                "field": "n",
+                "type": "quantitative",
+                "format": ","
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
 }
