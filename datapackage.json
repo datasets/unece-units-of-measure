@@ -90,7 +90,7 @@
     {
       "name": "status-markers",
       "title": "380 of 2,136 UNECE unit codes carry a D or X status marker",
-      "description": "Unit-of-measure codes in UNECE Recommendation 20 (2021, Revision 17) by status marker: none, X (deleted) or D (deprecated), and one row with an unrecognised marker.",
+      "description": "Unit-of-measure codes in UNECE Recommendation 20 (2021, Revision 17) by the status marker kept from the source workbook. One row carries an unrecognised marker.",
       "resources": [
         "units-of-measure"
       ],
