@@ -258,7 +258,7 @@ X,AP,aluminium pound only,,3.1,,
 ,APZ,troy ounce or apothecary ounce,,2,tr oz,"3,110 348 x 10⁻³ kg"
 ,AQ,anti-hemophilic factor (AHF) unit,A unit of measure for blood potency (US).,3.9,,
 X,AR,suppository,,3.3,,
-D,ARE,are,Synonym: square decametre,2.0,a,10² m²
+D,ARE,are,Synonym: square decametre,2,a,10² m²
 ,AS,assortment,A unit of count defining the number of assortments (assortment: set of items grouped in a mixed collection).,3.9,,
 ,ASM,alcoholic strength by mass,A unit of mass defining the alcoholic strength of a liquid.,3.5,,
 ,ASU,alcoholic strength by volume,"A unit of volume defining the alcoholic strength of a liquid (e.g. spirit, wine, beer, etc), often at a specific temperature.",3.5,,
@@ -756,7 +756,7 @@ X,E5,metric long ton,Use ton (UK) or long ton (US) (common code LTN),3.1,,
 ,E95,mole per second,,1S,mol/s,s⁻¹ x mol
 ,E96,degree per second,,1M,°/s,"1,745 329 x 10⁻² rad x s⁻¹"
 ,E97,millimetre per degree Celcius metre,,1M,mm/(°C·m),10⁻³ K⁻¹
-,E98,degree Celsius per kelvin,,1M,°C/K,1.0
+,E98,degree Celsius per kelvin,,1M,°C/K,1
 ,E99,hectopascal per bar,,1M,hPa/bar,10⁻³
 ,EA,each,A unit of count defining the number of items regarded as separate units.,3.2,,
 ,EB,electronic mail box,A unit of count defining the number of electronic mail boxes.,3.9,,
@@ -765,7 +765,7 @@ X,EP,eleven pack,,3.2,,
 ,EQ,equivalent gallon,A unit of volume defining the number of gallons of product produced from concentrate.,3.1,,
 X,EV,envelope,"Use UN/ECE Recommendation 21 (refer to Note 2 in the spreadsheet introduction, 1st sheet).",3.9,,
 ,F01,bit per cubic metre,A unit of information equal to 1 bit (binary digit) per cubic metre.,3.6,bit/m³,
-,F02,kelvin per kelvin,,1M,K/K,1.0
+,F02,kelvin per kelvin,,1M,K/K,1
 ,F03,kilopascal per bar,,1M,kPa/bar,10⁻²
 ,F04,millibar per bar,,1M,mbar/bar,10⁻³
 ,F05,megapascal per bar,,1M,MPa/bar,10¹
@@ -1036,8 +1036,8 @@ X,H1,half page – electronic,,3.9,,
 X,H2,half litre,,3.8,,
 ,H20,cubic kilometre,,1S,km³,10⁹ m³
 ,H21,blank,A unit of count defining the number of blanks.,3.2,,
-,H22,volt square inch per pound-force,,2.0,V/(lbf/in²),"1,450 377 439 8 × 10⁻⁴ m³ x s⁻¹ x A⁻¹"
-,H23,volt per inch,,2.0,V/in,"3,937 007 874 × 10¹ m x kg x s⁻³ x A⁻¹"
+,H22,volt square inch per pound-force,,2,V/(lbf/in²),"1,450 377 439 8 × 10⁻⁴ m³ x s⁻¹ x A⁻¹"
+,H23,volt per inch,,2,V/in,"3,937 007 874 × 10¹ m x kg x s⁻³ x A⁻¹"
 ,H24,volt per microsecond,,1S,V/µs,10⁶ V/s
 ,H25,percent per kelvin,"A unit of proportion, equal to 0.01, in relation to the SI base unit Kelvin.",3.7,%/K,10⁻² K⁻¹
 ,H26,ohm per metre,,1M,Ω/m,Ω/m
@@ -1045,46 +1045,46 @@ X,H2,half litre,,3.8,,
 ,H28,microfarad per kilometre,,1S,µF/km,10⁻⁹ F/m
 ,H29,microgram per litre,,1M,µg/l,10⁻⁶ m⁻³ x kg
 ,H30,square micrometre (square micron),,1S,µm²,10⁻¹² m²
-,H31,ampere per kilogram,,1.0,A/kg,A x kg⁻¹
-,H32,ampere squared second,,1.0,A²·s,A² x s
+,H31,ampere per kilogram,,1,A/kg,A x kg⁻¹
+,H32,ampere squared second,,1,A²·s,A² x s
 ,H33,farad per kilometre,,1S,F/km,10⁻³ F/m
 ,H34,hertz metre,,2,Hz·m,Hz x m
-,H35,kelvin metre per watt,,1.0,K·m/W,K x m⁻¹ x kg⁻¹ x s³
+,H35,kelvin metre per watt,,1,K·m/W,K x m⁻¹ x kg⁻¹ x s³
 ,H36,megaohm per kilometre,,1M,MΩ/km,10³ Ω/m
 ,H37,megaohm per metre,,1M,MΩ/m,10⁶ Ω/m
 ,H38,megaampere,,1S,MA,10⁶ A
 ,H39,megahertz kilometre,,2,MHz·km,10⁹ Hz x m
-,H40,newton per ampere,,1.0,N/A,kg x m x s⁻² x A⁻¹
-,H41,"newton metre watt to the power minus 0,5",,2.0,N·m·W⁻⁰‧⁵,kg x m² x s⁻² x W⁻⁰‧⁵
+,H40,newton per ampere,,1,N/A,kg x m x s⁻² x A⁻¹
+,H41,"newton metre watt to the power minus 0,5",,2,N·m·W⁻⁰‧⁵,kg x m² x s⁻² x W⁻⁰‧⁵
 ,H42,pascal per metre,,1M,Pa/m,m⁻² kg x s⁻²
 ,H43,siemens per centimetre,,1S,S/cm,10² S/m
 ,H44,teraohm,,1S,TΩ,10¹² Ω
-,H45,volt second per metre,,1.0,V·s/m,m x kg x s⁻² x A⁻¹
+,H45,volt second per metre,,1,V·s/m,m x kg x s⁻² x A⁻¹
 ,H46,volt per second,,1S,V/s,m² x kg x s⁻⁴ x A⁻¹
-,H47,watt per cubic metre,,1.0,W/m³,m⁻¹ x kg x s⁻³
+,H47,watt per cubic metre,,1,W/m³,m⁻¹ x kg x s⁻³
 ,H48,attofarad,,1S,aF,10⁻¹⁸ m⁻² x kg⁻¹ x s⁴ x A²
 ,H49,centimetre per hour,,1M,cm/h,"0,277 777 778 × 10⁻⁶ m x s⁻¹"
 ,H50,reciprocal cubic centimetre,,1M,cm⁻³,10⁶ m⁻³
-,H51,decibel per kilometre,,1.0,dB/km,10⁻⁴ B/m
-,H52,decibel per metre,,1.0,dB/m,10⁻¹ B/m
+,H51,decibel per kilometre,,1,dB/km,10⁻⁴ B/m
+,H52,decibel per metre,,1,dB/m,10⁻¹ B/m
 ,H53,kilogram per bar,,1M,kg/bar,10⁻⁵ m x s²
 ,H54,kilogram per cubic decimetre kelvin,,1M,(kg/dm³)/K,10³ m⁻³ x kg x K⁻¹
 ,H55,kilogram per cubic decimetre bar,,1M,(kg/dm³)/bar,10⁻² m⁻² x s²
-,H56,kilogram per square metre second,,1.0,kg/(m²·s),kg m⁻² x s⁻¹
-,H57,inch per two pi radiant,,2.0,in/revolution,"2,54 x 10⁻² m/(2 x π x rad)"
-,H58,metre per volt second,,1.0,m/(V·s),m⁻¹ x kg⁻¹ x s² x A
-,H59,square metre per newton,,1.0,m²/N,m x kg⁻¹ x s²
-,H60,cubic metre per cubic metre,,1M,m³/m³,1.0
+,H56,kilogram per square metre second,,1,kg/(m²·s),kg m⁻² x s⁻¹
+,H57,inch per two pi radiant,,2,in/revolution,"2,54 x 10⁻² m/(2 x π x rad)"
+,H58,metre per volt second,,1,m/(V·s),m⁻¹ x kg⁻¹ x s² x A
+,H59,square metre per newton,,1,m²/N,m x kg⁻¹ x s²
+,H60,cubic metre per cubic metre,,1M,m³/m³,1
 ,H61,millisiemens per centimetre,,1S,mS/cm,10⁻¹ S/m
 ,H62,millivolt per minute,,1M,mV/min,"1,666 666 667 × 10⁻⁵ m² x kg x s⁻⁴ x A⁻¹"
 ,H63,milligram per square centimetre,,1S,mg/cm²,10⁻² m⁻² x kg
 ,H64,milligram per gram,,1S,mg/g,10⁻³ 1
 ,H65,millilitre per cubic metre,,1M,ml/m³,10⁻⁶ 1
-,H66,millimetre per year,,2.0,mm/y,"3,15576 × 10⁴ m x s⁻¹"
-,H67,millimetre per hour,,2.0,mm/h,"0,277 777 778 × 10⁻⁷ m x s⁻¹"
+,H66,millimetre per year,,2,mm/y,"3,15576 × 10⁴ m x s⁻¹"
+,H67,millimetre per hour,,2,mm/h,"0,277 777 778 × 10⁻⁷ m x s⁻¹"
 ,H68,millimole per gram,,1M,mmol/g,mol x kg⁻¹
 ,H69,picopascal per kilometre,,1M,pPa/km,10⁻¹⁵ m⁻² x kg x s⁻²
-,H70,picosecond,,1.0,ps,10⁻¹² s
+,H70,picosecond,,1,ps,10⁻¹² s
 ,H71,percent per month,"A unit of proportion, equal to 0.01, in relation to a month.",3.7,%/mo,
 ,H72,percent per hectobar,"A unit of proportion, equal to 0.01, in relation to 100-fold of the unit bar.",3.7,%/hbar,
 ,H73,percent per decakelvin,"A unit of proportion, equal to 0.01, in relation to 10-fold of the SI base unit Kelvin.",3.7,%/daK,10⁻³ K⁻¹
@@ -1113,7 +1113,7 @@ D,H78,conventional centimetre of water,,2,cm H₂O,"9,806 65 × 10¹ Pa"
 ,H98,percent per inch,"A unit of proportion, equal to 0.01, in relation to an inch.",3.7,%/in,"0,393 700 8 m⁻¹"
 ,H99,percent per metre,"A unit of proportion, equal to 0.01, in relation to a metre.",3.7,%/m,10⁻² m⁻¹
 ,HA,hank,"A unit of length, typically for yarn.",3.9,,
-D,HAR,hectare,Synonym: square hectometre,2.0,ha,10⁴ m²
+D,HAR,hectare,Synonym: square hectometre,2,ha,10⁴ m²
 ,HBA,hectobar,,1M,hbar,10⁷ Pa
 ,HBX,hundred boxes,A unit of count defining the number of boxes in multiples of one hundred box units.,3.2,,
 ,HC,hundred count,A unit of count defining the number of units counted in multiples of 100.,3.7,,
@@ -1442,7 +1442,7 @@ X,KTM,kilometre,,1S,km,10³ m
 ,L49,peck (US dry) per hour,,2,pk (US dry)/h,"2,447 158 x 10⁻⁶ m³/s"
 ,L50,peck (US dry) per minute,,2,pk (US dry)/min,"1,468 295 x 10⁻⁴ m³/s"
 ,L51,peck (US dry) per second,,2,pk (US dry)/s,"8,809 768 x 10⁻³ m³/s"
-,L52,psi per psi,,2,psi/psi,1.0
+,L52,psi per psi,,2,psi/psi,1
 ,L53,pint (UK) per day,,2,pt (UK)/d,"6,577 098 x 10⁻⁹ m³/s"
 ,L54,pint (UK) per hour,,2,pt (UK)/h,"1,578 504 x 10⁻⁷ m³/s"
 ,L55,pint (UK) per minute,,2,pt (UK)/min,"9,471 022 x 10⁻⁶ m³/s"
@@ -1554,7 +1554,7 @@ X,M0,magnetic tape,,3.6,,
 ,M43,mil,"Unit to indicate an angle at military zone, equal to the 6400th part of the full circle of the 360° or 2·p·rad.",2,mil,"9,817 477  x 10⁻⁴ rad"
 ,M44,revolution,Unit to identify an angle of the full circle of 360° or 2·p·rad (Refer ISO/TC12 SI Guide).,2,rev,"6,283 185 rad"
 ,M45,degree [unit of angle] per second squared,360 part of a full circle divided by the power of the SI base unit second and the exponent 2.,1M,°/s²,"1,745 329 x 10⁻² rad / s"
-,M46,revolution per minute,Unit of the angular velocity.,2.0,r/min,"0,104 719 8 rad/s"
+,M46,revolution per minute,Unit of the angular velocity.,2,r/min,"0,104 719 8 rad/s"
 ,M47,circular mil,"Unit of an area, of which the size is given by a diameter of length of 1 mm (0,001 in) based on the formula: area = p·(diameter/2)².",2,cmil,"5,067 075 x 10⁻¹⁰ m²"
 ,M48,square mile (based on U.S. survey foot),"Unit of the area, which is mainly common in the agriculture and forestry.",2,mi² (US survey),"2,589 998 x 10⁶ m²"
 ,M49,chain (based on U.S. survey foot),Unit of the length according the Anglo-American system of units.,2,ch (US survey) ,"2,011684 x 10 m"
@@ -1583,7 +1583,7 @@ X,M0,magnetic tape,,3.6,,
 ,M71,cubic metre per pascal,Power of the SI base unit meter by exponent 3 divided by the derived SI base unit pascal.,1S,m³/Pa,kg⁻¹ x m⁴ x s²
 ,M72,bel,Logarithmic relationship to base 10.,1M,B,B
 ,M73,kilogram per cubic metre pascal,SI base unit kilogram divided by the product of the power of the SI base unit metre with exponent 3 and the derived SI unit pascal.,1M,(kg/m³)/Pa,m⁻² x s²
-,M74,kilogram per pascal,SI base unit kilogram divided by the derived SI unit pascal.,2.0,kg/Pa,m x s²
+,M74,kilogram per pascal,SI base unit kilogram divided by the derived SI unit pascal.,2,kg/Pa,m x s²
 ,M75,kilopound-force,1000-fold of the unit of the force pound-force (lbf) according to the Anglo-American system of units with the relationship.,2,kip,"4,448 222 x 10³ N"
 ,M76,poundal,"Non SI-conforming unit of the power, which corresponds to a mass of a pound multiplied with the acceleration of a foot per square second.",2,pdl,"1,382 550 x 10⁻¹ N"
 ,M77,kilogram metre per second squared,Product of the SI base unit kilogram and the SI base unit metre divided by the power of the SI base unit second by exponent 2.,2,kg·m/s²,(kg x m)/s²
@@ -1591,8 +1591,8 @@ X,M0,magnetic tape,,3.6,,
 ,M79,square foot per hour,Power of the unit foot according to the Anglo-American and Imperial system of units by exponent 2 divided by the unit of time hour.,2,ft²/h,"2,580 64 x 10⁻⁵ m²/s"
 ,M80,stokes per pascal,CGS (Centimetre-Gram-Second system) unit stokes divided by the derived SI unit pascal.,2,St/Pa,10⁻⁴ kg⁻¹ x m³ x s
 ,M81,square centimetre per second,"0,000 1-fold of the power of the SI base unit metre by exponent 2 divided by the SI base unit second.",2,cm²/s,10⁻⁴ m²/s
-,M82,square metre per second pascal,Power of the SI base unit metre with the exponent 2 divided by the SI base unit second and the derived SI unit pascal.,1.0,(m²/s)/Pa,kg⁻¹ x m³ x s
-,M83,denier,Traditional unit for the indication of the linear mass of textile fibers and yarns.,2.0,den,"1,111 111 x 10⁻⁷ kg/m"
+,M82,square metre per second pascal,Power of the SI base unit metre with the exponent 2 divided by the SI base unit second and the derived SI unit pascal.,1,(m²/s)/Pa,kg⁻¹ x m³ x s
+,M83,denier,Traditional unit for the indication of the linear mass of textile fibers and yarns.,2,den,"1,111 111 x 10⁻⁷ kg/m"
 ,M84,pound per yard,Unit for linear mass according to avoirdupois system of units.,2,lb/yd,"4,960 546 x 10⁻¹ kg/m"
 ,M85,"ton, assay",Non SI-conforming unit of the mass used in the mineralogy to determine the concentration of precious metals in ore according to the mass of the precious metal in milligrams in a sample of the mass of an assay sound (number of troy ounces in a short ton (1 000 lb)).,2,,"2,916 667 x 10⁻² kg"
 ,M86,pfund,Outdated unit of the mass used in Germany.,2,pfd,"0,5 kg"
@@ -1601,7 +1601,7 @@ X,M0,magnetic tape,,3.6,,
 ,M89,tonne per year,Unit tonne divided by the unit year with 365 days.,2,t/y,"3,168 808 781 x 10⁻⁵ kg/s"
 ,M9,million Btu per 1000 cubic foot,,3.9,MBTU/kft³,
 ,M90,kilopound per hour,1000-fold of the unit of the mass avoirdupois pound according to the avoirdupois unit system divided by the unit hour.,2,klb/h,"0,125 997 889 kg/s"
-,M91,pound per pound,Proportion of the mass consisting of the avoirdupois pound according to the avoirdupois unit system divided by the avoirdupois pound according to the avoirdupois unit system.,2.0,lb/lb,1.0
+,M91,pound per pound,Proportion of the mass consisting of the avoirdupois pound according to the avoirdupois unit system divided by the avoirdupois pound according to the avoirdupois unit system.,2,lb/lb,1
 ,M92,pound-force foot,Product of the unit pound-force according to the Anglo-American system of units and the unit foot according to the Anglo-American and the Imperial system of units.,2,lbf·ft,"1,355 818 N x m"
 ,M93,newton metre per radian,Product of the derived SI unit newton and the SI base unit metre divided by the unit radian.,1M,N·m/rad,m² x kg x s⁻² x rad⁻¹
 ,M94,kilogram metre,Unit of imbalance as a product of the SI base unit kilogram and the SI base unit metre.,1S,kg·m,kg x m
@@ -1652,8 +1652,8 @@ X,MV,number of mults,,3.7,,
 ,MVA,megavolt - ampere,,1S,MV·A,10⁶ V x A
 ,MWH,megawatt hour (1000 kW.h),A unit of power defining the total amount of bulk energy transferred or consumed.,1S,MW·h,"3,6 x 10⁹ J"
 ,N1,pen calorie,A unit of count defining the number of calories prescribed daily for parenteral/enteral therapy.,3.9,,
-,N10,pound foot per second,Product of the avoirdupois pound according to the avoirdupois unit system and the unit foot according to the Anglo-American and Imperial system of units divided by the SI base unit second.,2.0,lb·(ft/s),"1,382 550 x 10⁻¹ kg x m/s"
-,N11,pound inch per second,Product of the avoirdupois pound according to the avoirdupois unit system and the unit inch according to the Anglo-American and Imperial system of units divided by the SI base unit second.,2.0,lb·(in/s),"1,152 125 x 10⁻² kg x m/s"
+,N10,pound foot per second,Product of the avoirdupois pound according to the avoirdupois unit system and the unit foot according to the Anglo-American and Imperial system of units divided by the SI base unit second.,2,lb·(ft/s),"1,382 550 x 10⁻¹ kg x m/s"
+,N11,pound inch per second,Product of the avoirdupois pound according to the avoirdupois unit system and the unit inch according to the Anglo-American and Imperial system of units divided by the SI base unit second.,2,lb·(in/s),"1,152 125 x 10⁻² kg x m/s"
 ,N12,Pferdestaerke,"Obsolete unit of the power relating to DIN 1301-3:1979: 1 PS = 735,498 75 W.",2,PS,"7,354 988 x 10² W"
 ,N13,centimetre of mercury (0 ºC),"Non SI-conforming unit of pressure, at which a value of 1 cmHg meets the static pressure, which is generated by a mercury at a temperature of 0 °C with a height of 1 centimetre .",2,cmHg (0 ºC),"1,333 22 x 10³ Pa"
 ,N14,centimetre of water (4 ºC),"Non SI-conforming unit of pressure, at which a value of 1 cmH2O meets the static pressure, which is generated by a head of water at a temperature of 4 °C with a height of 1 centimetre .",2,cmH₂O (4 °C),"9,806 38 x 10 Pa"
@@ -1672,42 +1672,42 @@ X,N2,number of lines,,3.9,,
 ,N26,poundal per square inch,Non SI-conforming unit of the pressure according to the Imperial system of units (poundal by square inch).,2,pdl/in²,"2,142 957 × 10² Pa"
 ,N27,foot to the fourth power,"Power of the unit foot according to the Anglo-American and Imperial system of units by exponent 4 according to NIST: 1 ft4 = 8,630 975 m4.",2,ft⁴,"8,630 975 x 10⁻³ m⁴"
 ,N28,cubic decimetre per kilogram,"0,001 fold of the power of the SI base unit meter by exponent 3 divided by the SI based unit kilogram.",1M,dm³/kg,10⁻³ m³ x kg⁻¹
-,N29,cubic foot per pound,Power of the unit foot according to the Anglo-American and Imperial system of units by exponent 3 divided by the unit avoirdupois pound according to the avoirdupois unit system.,2.0,ft³/lb,"6,242 796 x 10⁻² m³/kg"
+,N29,cubic foot per pound,Power of the unit foot according to the Anglo-American and Imperial system of units by exponent 3 divided by the unit avoirdupois pound according to the avoirdupois unit system.,2,ft³/lb,"6,242 796 x 10⁻² m³/kg"
 ,N3,print point,,3.5,,"0,013 8 in (approx)"
-,N30,cubic inch per pound,Power of the unit inch according to the Anglo-American and Imperial system of units by exponent 3 divided by the avoirdupois pound according to the avoirdupois unit system .,2.0,in³/lb,"3,612 728 x 10⁻⁵ m³/kg"
+,N30,cubic inch per pound,Power of the unit inch according to the Anglo-American and Imperial system of units by exponent 3 divided by the avoirdupois pound according to the avoirdupois unit system .,2,in³/lb,"3,612 728 x 10⁻⁵ m³/kg"
 ,N31,kilonewton per metre,1000-fold of the derived SI unit newton divided by the SI base unit metre.,1M,kN/m,10³ N/m
-,N32,poundal per inch,Non SI-conforming unit of the surface tension according to the Imperial unit system as quotient poundal by inch.,2.0,pdl/in,"5,443 110 N/m"
-,N33,pound-force per yard,Unit of force per unit length based on the Anglo-American system of units.,2.0,lbf/yd,"4,864 635 N/m"
-,N34,poundal second per square foot,Non SI-conforming unit of viscosity.,2.0,(pdl/ft²)·s,"1,488 164 Pa x s"
+,N32,poundal per inch,Non SI-conforming unit of the surface tension according to the Imperial unit system as quotient poundal by inch.,2,pdl/in,"5,443 110 N/m"
+,N33,pound-force per yard,Unit of force per unit length based on the Anglo-American system of units.,2,lbf/yd,"4,864 635 N/m"
+,N34,poundal second per square foot,Non SI-conforming unit of viscosity.,2,(pdl/ft²)·s,"1,488 164 Pa x s"
 ,N35,poise per pascal,CGS (Centimetre-Gram-Second system) unit poise divided by the derived SI unit pascal.,2,P/Pa,"0,1 s"
 ,N36,newton second per square metre,Unit of the dynamic viscosity as a product of unit of the pressure (newton by square metre) multiplied with the SI base unit second.,1S,(N/m²)·s,Pa x s
-,N37,kilogram per metre second,Unit of the dynamic viscosity as a quotient SI base unit kilogram divided by the SI base unit metre and by the SI base unit second.,1.0,kg/(m·s),Pa x s
-,N38,kilogram per metre minute,Unit of the dynamic viscosity as a quotient SI base unit kilogram divided by the SI base unit metre and by the unit minute.,1.0,kg/(m·min),"1,666 67 × 10⁻² Pa x s"
+,N37,kilogram per metre second,Unit of the dynamic viscosity as a quotient SI base unit kilogram divided by the SI base unit metre and by the SI base unit second.,1,kg/(m·s),Pa x s
+,N38,kilogram per metre minute,Unit of the dynamic viscosity as a quotient SI base unit kilogram divided by the SI base unit metre and by the unit minute.,1,kg/(m·min),"1,666 67 × 10⁻² Pa x s"
 ,N39,kilogram per metre day,Unit of the dynamic viscosity as a quotient SI base unit kilogram divided by the SI base unit metre and by the unit day.,1M,kg/(m·d),"1,157 41 × 10⁻⁵ Pa x s"
 ,N40,kilogram per metre hour,Unit of the dynamic viscosity as a quotient SI base unit kilogram divided by the SI base unit metre and by the unit hour.,1M,kg/(m·h),"2,777 78 × 10⁻⁴ Pa x s"
 ,N41,gram per centimetre second,"Unit of the dynamic viscosity as a quotient of the 0,001-fold of the SI base unit kilogram divided by the 0,01-fold of the SI base unit metre and SI base unit second.",1M,g/(cm·s),"0,1 Pa x s"
-,N42,poundal second per square inch,Non SI-conforming unit of dynamic viscosity according to the Imperial system of units as product unit of the pressure (poundal by square inch) multiplied by the SI base unit second.,2.0,(pdl/in²)·s,"2,142 957 x 10² Pa x s"
-,N43,pound per foot minute,Unit of the dynamic viscosity according to the Anglo-American unit system.,2.0,lb/(ft·min),"2,480 273 x 10⁻²  Pa x s"
-,N44,pound per foot day,Unit of the dynamic viscosity according to the Anglo-American unit system.,2.0,lb/(ft·d),"1,722 412 x 10⁻⁵ Pa x s"
+,N42,poundal second per square inch,Non SI-conforming unit of dynamic viscosity according to the Imperial system of units as product unit of the pressure (poundal by square inch) multiplied by the SI base unit second.,2,(pdl/in²)·s,"2,142 957 x 10² Pa x s"
+,N43,pound per foot minute,Unit of the dynamic viscosity according to the Anglo-American unit system.,2,lb/(ft·min),"2,480 273 x 10⁻²  Pa x s"
+,N44,pound per foot day,Unit of the dynamic viscosity according to the Anglo-American unit system.,2,lb/(ft·d),"1,722 412 x 10⁻⁵ Pa x s"
 ,N45,cubic metre per second pascal,Power of the SI base unit meter by exponent 3 divided by the product of the SI base unit second and the derived SI base unit pascal.,1S,(m³/s)/Pa,kg⁻¹ x m⁴ x s
 ,N46,foot poundal,Unit of the work (force-path).,2,ft·pdl,"4,214 011 x 10⁻² J"
-,N47,inch poundal,Unit of work (force multiplied by path) according to the Imperial system of units as a product unit inch multiplied by poundal.,2.0,in·pdl,"3,511 677 x 10⁻³ J"
-,N48,watt per square centimetre,"Derived SI unit watt divided by the power of the 0,01-fold the SI base unit metre by exponent 2.",2.0,W/cm²,10⁴ W/m²
-,N49,watt per square inch,Derived SI unit watt divided by the power of the unit inch according to the Anglo-American and Imperial system of units by exponent 2.,2.0,W/in²,"1,550 003 x 10³ W/m²"
-,N50,British thermal unit (international table) per square foot hour,Unit of the surface heat flux according to the Imperial system of units.,2.0,BtuIT/(ft²·h),"3,154 591 W/m²"
-,N51,British thermal unit (thermochemical) per square foot hour,Unit of the surface heat flux according to the Imperial system of units.,2.0,Btuth/(ft²·h),"3,152 481 W/m²"
-,N52,British thermal unit (thermochemical) per square foot minute,Unit of the surface heat flux according to the Imperial system of units.,2.0,Btuth/(ft²·min) ,"1,891 489 x 10² W/m²"
-,N53,British thermal unit (international table) per square foot second,Unit of the surface heat flux according to the Imperial system of units.,2.0,BtuIT/(ft²·s),"1,135 653 x 10⁴ W/m²"
-,N54,British thermal unit (thermochemical) per square foot second,Unit of the surface heat flux according to the Imperial system of units.,2.0,Btuth/(ft²·s),"1,134 893 x 10⁴ W/m²"
-,N55,British thermal unit (international table) per square inch second,Unit of the surface heat flux according to the Imperial system of units.,2.0,BtuIT/(in²·s),"1,634 246 x 10⁶ W/m²"
-,N56,calorie (thermochemical) per square centimetre minute,Unit of the surface heat flux according to the Imperial system of units.,2.0,calth/(cm²·min),"6,973 333 x 10² W/m²"
-,N57,calorie (thermochemical) per square centimetre second,Unit of the surface heat flux according to the Imperial system of units.,2.0,calth/(cm²·s),"4,184 x 10⁴ W/m²"
-,N58,British thermal unit (international table) per cubic foot,Unit of the energy density according to the Imperial system of units.,2.0,BtuIT/ft³,"3,725 895 x10⁴ J/m³"
-,N59,British thermal unit (thermochemical) per cubic foot,Unit of the energy density according to the Imperial system of units.,2.0,Btuth/ft³,"3,723 403 x10⁴ J/m³"
-,N60,British thermal unit (international table) per degree Fahrenheit,Unit of the heat capacity according to the Imperial system of units.,2.0,BtuIT/ºF,"1,899 101 x 10³ J/K"
-,N61,British thermal unit (thermochemical) per degree Fahrenheit,Unit of the heat capacity according to the Imperial system of units.,2.0,Btuth/ºF,"1,897 830 x 10³ J/K"
-,N62,British thermal unit (international table) per degree Rankine,Unit of the heat capacity according to the Imperial system of units.,2.0,BtuIT/ºR,"1,899 101 x 10³ J/K"
-,N63,British thermal unit (thermochemical) per degree Rankine,Unit of the heat capacity according to the Imperial system of units.,2.0,Btuth/ºR,"1,897 830 x 10³ J/K"
+,N47,inch poundal,Unit of work (force multiplied by path) according to the Imperial system of units as a product unit inch multiplied by poundal.,2,in·pdl,"3,511 677 x 10⁻³ J"
+,N48,watt per square centimetre,"Derived SI unit watt divided by the power of the 0,01-fold the SI base unit metre by exponent 2.",2,W/cm²,10⁴ W/m²
+,N49,watt per square inch,Derived SI unit watt divided by the power of the unit inch according to the Anglo-American and Imperial system of units by exponent 2.,2,W/in²,"1,550 003 x 10³ W/m²"
+,N50,British thermal unit (international table) per square foot hour,Unit of the surface heat flux according to the Imperial system of units.,2,BtuIT/(ft²·h),"3,154 591 W/m²"
+,N51,British thermal unit (thermochemical) per square foot hour,Unit of the surface heat flux according to the Imperial system of units.,2,Btuth/(ft²·h),"3,152 481 W/m²"
+,N52,British thermal unit (thermochemical) per square foot minute,Unit of the surface heat flux according to the Imperial system of units.,2,Btuth/(ft²·min) ,"1,891 489 x 10² W/m²"
+,N53,British thermal unit (international table) per square foot second,Unit of the surface heat flux according to the Imperial system of units.,2,BtuIT/(ft²·s),"1,135 653 x 10⁴ W/m²"
+,N54,British thermal unit (thermochemical) per square foot second,Unit of the surface heat flux according to the Imperial system of units.,2,Btuth/(ft²·s),"1,134 893 x 10⁴ W/m²"
+,N55,British thermal unit (international table) per square inch second,Unit of the surface heat flux according to the Imperial system of units.,2,BtuIT/(in²·s),"1,634 246 x 10⁶ W/m²"
+,N56,calorie (thermochemical) per square centimetre minute,Unit of the surface heat flux according to the Imperial system of units.,2,calth/(cm²·min),"6,973 333 x 10² W/m²"
+,N57,calorie (thermochemical) per square centimetre second,Unit of the surface heat flux according to the Imperial system of units.,2,calth/(cm²·s),"4,184 x 10⁴ W/m²"
+,N58,British thermal unit (international table) per cubic foot,Unit of the energy density according to the Imperial system of units.,2,BtuIT/ft³,"3,725 895 x10⁴ J/m³"
+,N59,British thermal unit (thermochemical) per cubic foot,Unit of the energy density according to the Imperial system of units.,2,Btuth/ft³,"3,723 403 x10⁴ J/m³"
+,N60,British thermal unit (international table) per degree Fahrenheit,Unit of the heat capacity according to the Imperial system of units.,2,BtuIT/ºF,"1,899 101 x 10³ J/K"
+,N61,British thermal unit (thermochemical) per degree Fahrenheit,Unit of the heat capacity according to the Imperial system of units.,2,Btuth/ºF,"1,897 830 x 10³ J/K"
+,N62,British thermal unit (international table) per degree Rankine,Unit of the heat capacity according to the Imperial system of units.,2,BtuIT/ºR,"1,899 101 x 10³ J/K"
+,N63,British thermal unit (thermochemical) per degree Rankine,Unit of the heat capacity according to the Imperial system of units.,2,Btuth/ºR,"1,897 830 x 10³ J/K"
 ,N64,British thermal unit (thermochemical) per pound degree Rankine,Unit of the heat capacity (British thermal unit according to the international table according to the Rankine degree) according to the Imperial system of units divided by the unit avoirdupois pound according to the avoirdupois system of units.,2,(Btuth/°R)/lb,"4,184 x 10³ J/(kg x K)"
 ,N65,kilocalorie (international table) per gram kelvin,"Unit of the mass-related heat capacity as quotient 1000-fold of the calorie (international table) divided by the product of the 0,001-fold of the SI base units kilogram and kelvin.",2,(kcalIT/K)/g,"4,186 8 x 10⁶ J/(kg x K)"
 ,N66,British thermal unit (39 ºF),Unit of heat energy according to the Imperial system of units in a reference temperature of 39 °F.,2,Btu (39 ºF) ,"1,059 67  x 10³ J"
@@ -1727,21 +1727,21 @@ X,N2,number of lines,,3.9,,
 ,N80,watt per metre degree Celsius,Derived SI unit watt divided by the product of the SI base unit metre and the unit for temperature degree Celsius.,1M,W/(m·°C),W/(m x K)
 ,N81,kilowatt per metre kelvin,1000-fold of the derived SI unit watt divided by the product of the SI base unit metre and the SI base unit kelvin.,1M,kW/(m·K),10³ W/(m x K)
 ,N82,kilowatt per metre degree Celsius,1000-fold of the derived SI unit watt divided by the product of the SI base unit metre and the unit for temperature degree Celsius.,1M,kW/(m·°C),10³ W/(m x K)
-,N83,metre per degree Celcius metre,SI base unit metre divided by the product of the unit degree Celsius and the SI base unit metre.,2.0,m/(°C·m),K⁻¹
-,N84,degree Fahrenheit hour per British thermal unit (international table),Non SI-conforming unit of the thermal resistance according to the Imperial system of units.,2.0,ºF/(BtuIT/h),"1,895 634 K/W"
-,N85,degree Fahrenheit hour per British thermal unit (thermochemical),Non SI-conforming unit of the thermal resistance according to the Imperial system of units.,2.0,ºF/(Btuth/h),"1,896 903 K/W"
-,N86,degree Fahrenheit second per British thermal unit (international table),Non SI-conforming unit of the thermal resistance according to the Imperial system of units.,2.0,ºF/(BtuIT/s),"5,265 651 x 10⁻⁴ K/W"
-,N87,degree Fahrenheit second per British thermal unit (thermochemical),Non SI-conforming unit of the thermal resistance according to the Imperial system of units.,2.0,ºF/(Btuth/s),"5,269 175 x 10⁻⁴ K/W"
-,N88,degree Fahrenheit hour square foot per British thermal unit (international table) inch,Unit of specific thermal resistance according to the Imperial system of units.,2.0,ºF·h·ft²/(BtuIT·in),"6,933 472 K x m/W"
-,N89,degree Fahrenheit hour square foot per British thermal unit (thermochemical) inch,Unit of specific thermal resistance according to the Imperial system of units.,2.0,ºF·h·ft²/(Btuth·in),"6,938 112 K x m/W"
+,N83,metre per degree Celcius metre,SI base unit metre divided by the product of the unit degree Celsius and the SI base unit metre.,2,m/(°C·m),K⁻¹
+,N84,degree Fahrenheit hour per British thermal unit (international table),Non SI-conforming unit of the thermal resistance according to the Imperial system of units.,2,ºF/(BtuIT/h),"1,895 634 K/W"
+,N85,degree Fahrenheit hour per British thermal unit (thermochemical),Non SI-conforming unit of the thermal resistance according to the Imperial system of units.,2,ºF/(Btuth/h),"1,896 903 K/W"
+,N86,degree Fahrenheit second per British thermal unit (international table),Non SI-conforming unit of the thermal resistance according to the Imperial system of units.,2,ºF/(BtuIT/s),"5,265 651 x 10⁻⁴ K/W"
+,N87,degree Fahrenheit second per British thermal unit (thermochemical),Non SI-conforming unit of the thermal resistance according to the Imperial system of units.,2,ºF/(Btuth/s),"5,269 175 x 10⁻⁴ K/W"
+,N88,degree Fahrenheit hour square foot per British thermal unit (international table) inch,Unit of specific thermal resistance according to the Imperial system of units.,2,ºF·h·ft²/(BtuIT·in),"6,933 472 K x m/W"
+,N89,degree Fahrenheit hour square foot per British thermal unit (thermochemical) inch,Unit of specific thermal resistance according to the Imperial system of units.,2,ºF·h·ft²/(Btuth·in),"6,938 112 K x m/W"
 ,N90,kilofarad,1000-fold of the derived SI unit farad.,1M,kF,10³ F
-,N91,reciprocal joule,Reciprocal of the derived SI unit joule.,1.0,1/J,1/J
+,N91,reciprocal joule,Reciprocal of the derived SI unit joule.,1,1/J,1/J
 ,N92,picosiemens,"0,000 000 000 001-fold of the derived SI unit siemens.",1M,pS,10⁻¹² S
 ,N93,ampere per pascal,SI base unit ampere divided by the derived SI unit pascal.,1M,A/Pa,kg⁻¹ x m x s² x A
-,N94,franklin,"CGS (Centimetre-Gram-Second system) unit of the electrical charge, where the charge amounts to exactly 1 Fr where the force of 1 dyn on an equal load is performed at a distance of 1 cm.",2.0,Fr,"3,335 641 x 10⁻¹⁰ C"
+,N94,franklin,"CGS (Centimetre-Gram-Second system) unit of the electrical charge, where the charge amounts to exactly 1 Fr where the force of 1 dyn on an equal load is performed at a distance of 1 cm.",2,Fr,"3,335 641 x 10⁻¹⁰ C"
 ,N95,ampere minute,A unit of electric charge defining the amount of charge accumulated by a steady flow of one ampere for one minute..,1M,A·min,60 C
-,N96,biot,CGS (Centimetre-Gram-Second system) unit of the electric power which is defined by a force of 2 dyn per cm between two parallel conductors of infinite length with negligible cross-section in the distance of 1 cm.,2.0,Bi,10¹ A
-,N97,gilbert,"CGS (Centimetre-Gram-Second system) unit of the magnetomotive force, which is defined by the work to increase the magnetic potential of a positive common pol with 1 erg.",2.0,Gi,"7,957 747 x 10⁻¹ A"
+,N96,biot,CGS (Centimetre-Gram-Second system) unit of the electric power which is defined by a force of 2 dyn per cm between two parallel conductors of infinite length with negligible cross-section in the distance of 1 cm.,2,Bi,10¹ A
+,N97,gilbert,"CGS (Centimetre-Gram-Second system) unit of the magnetomotive force, which is defined by the work to increase the magnetic potential of a positive common pol with 1 erg.",2,Gi,"7,957 747 x 10⁻¹ A"
 ,N98,volt per pascal,Derived SI unit volt divided by the derived SI unit pascal.,1M,V/Pa,m³ x s⁻¹ x A⁻¹
 ,N99,picovolt,"0,000 000 000 001-fold of the derived SI unit volt.",1M,pV,10⁻¹² V
 ,NA,milligram per kilogram,,1S,mg/kg,10⁻⁶  1
@@ -1793,11 +1793,11 @@ D,OZ,ounce av,A unit of measure equal to 1/16 of a pound or about 28.3495 grams 
 ,OZI,fluid ounce (UK),,2,fl oz (UK),"2,841 306 x 10⁻⁵ m³"
 X,P0,page - electronic,,3.9,,
 ,P1,percent,A unit of proportion equal to 0.01.,3.7,% or pct,1 x 10⁻²
-,P10,coulomb per metre,Derived SI unit coulomb divided by the SI base unit metre.,1.0,C/m,m⁻¹ x s x A
+,P10,coulomb per metre,Derived SI unit coulomb divided by the SI base unit metre.,1,C/m,m⁻¹ x s x A
 ,P11,kiloweber,1000 fold of the derived SI unit weber.,1M,kWb,10³ Wb
-,P12,gamma,Unit of magnetic flow density.,2.0,γ,10⁻⁹ T
+,P12,gamma,Unit of magnetic flow density.,2,γ,10⁻⁹ T
 ,P13,kilotesla,1000-fold of the derived SI unit tesla.,1M,kT,10³ T
-,P14,joule per second,Quotient of the derived SI unit joule divided by the SI base unit second.,1.0,J/s,W
+,P14,joule per second,Quotient of the derived SI unit joule divided by the SI base unit second.,1,J/s,W
 ,P15,joule per minute,Quotient from the derived SI unit joule divided by the unit minute.,1M,J/min,"1,666 67 × 10⁻² W"
 ,P16,joule per hour,Quotient from the derived SI unit joule divided by the unit hour.,1M,J/h,"2,777 78 × 10⁻⁴ W"
 ,P17,joule per day,Quotient from the derived SI unit joule divided by the unit day.,1M,J/d,"1,157 41 × 10⁻⁵ W"
@@ -1807,40 +1807,40 @@ X,P0,page - electronic,,3.9,,
 ,P20,kilojoule per hour,Quotient from the 1000-fold of the derived SI unit joule divided by the unit hour.,1M,kJ/h,"2,777 78 x 10⁻¹ W"
 ,P21,kilojoule per day,Quotient from the 1000-fold of the derived SI unit joule divided by the unit day.,1M,kJ/d,"1,157 41 x 10⁻² W"
 ,P22,nanoohm,"0,000 000 001-fold of the derived SI unit ohm.",1M,nΩ,10⁻⁹ Ω
-,P23,ohm circular-mil per foot,Unit of resistivity.,2.0,Ω·cmil/ft ,"1,662 426 x 10⁻⁹ Ω x m"
+,P23,ohm circular-mil per foot,Unit of resistivity.,2,Ω·cmil/ft ,"1,662 426 x 10⁻⁹ Ω x m"
 ,P24,kilohenry,1000-fold of the derived SI unit henry.,1M,kH,10³ H
-,P25,lumen per square foot,Derived SI unit lumen divided by the power of the unit foot according to the Anglo-American and Imperial system of units by exponent 2.,2.0,lm/ft²,"1,076 391 x 10¹ cd x sr / m²"
-,P26,phot,"CGS (Centimetre-Gram-Second system) unit of luminance, defined as lumen by square centimetre.",2.0,ph,10⁴ cd x sr / m²
-,P27,footcandle,"Non SI conform traditional unit, defined as density of light which impinges on a surface which has a distance of one foot from a light source, which shines with an intensity of an international candle.",2.0,ftc,"1,076 391 x 10¹ cd x sr / m²"
-,P28,candela per square inch,SI base unit candela divided by the power of unit inch according to the Anglo-American and Imperial system of units by exponent 2.,2.0,cd/in²,"1,550 003 x 10³ cd/m²"
-,P29,footlambert,"Unit of the luminance according to the Anglo-American system of units, defined as emitted or reflected luminance of a lm/ft².",2.0,ftL,"3,426 259 cd/m²"
+,P25,lumen per square foot,Derived SI unit lumen divided by the power of the unit foot according to the Anglo-American and Imperial system of units by exponent 2.,2,lm/ft²,"1,076 391 x 10¹ cd x sr / m²"
+,P26,phot,"CGS (Centimetre-Gram-Second system) unit of luminance, defined as lumen by square centimetre.",2,ph,10⁴ cd x sr / m²
+,P27,footcandle,"Non SI conform traditional unit, defined as density of light which impinges on a surface which has a distance of one foot from a light source, which shines with an intensity of an international candle.",2,ftc,"1,076 391 x 10¹ cd x sr / m²"
+,P28,candela per square inch,SI base unit candela divided by the power of unit inch according to the Anglo-American and Imperial system of units by exponent 2.,2,cd/in²,"1,550 003 x 10³ cd/m²"
+,P29,footlambert,"Unit of the luminance according to the Anglo-American system of units, defined as emitted or reflected luminance of a lm/ft².",2,ftL,"3,426 259 cd/m²"
 X,P3,three pack,,3.2,,
-,P30,lambert,"CGS (Centimetre-Gram-Second system) unit of luminance, defined as the emitted or reflected luminance by one lumen per square centimetre.",2.0,Lb,"3,183 099 x 10³ cd/m²"
-,P31,stilb,"CGS (Centimetre-Gram-Second system) unit of luminance, defined as emitted or reflected luminance by one lumen per square centimetre.",2.0,sb,10⁴ cd/m²
-,P32,candela per square foot,Base unit SI candela divided by the power of the unit foot according to the Anglo-American and Imperial system of units by exponent 2.,2.0,cd/ft²,"1,076 391 x 10 cd/m²"
+,P30,lambert,"CGS (Centimetre-Gram-Second system) unit of luminance, defined as the emitted or reflected luminance by one lumen per square centimetre.",2,Lb,"3,183 099 x 10³ cd/m²"
+,P31,stilb,"CGS (Centimetre-Gram-Second system) unit of luminance, defined as emitted or reflected luminance by one lumen per square centimetre.",2,sb,10⁴ cd/m²
+,P32,candela per square foot,Base unit SI candela divided by the power of the unit foot according to the Anglo-American and Imperial system of units by exponent 2.,2,cd/ft²,"1,076 391 x 10 cd/m²"
 ,P33,kilocandela,1000-fold of the SI base unit candela.,1M,kcd,10³ cd
 ,P34,millicandela,"0,001-fold of the SI base unit candela.",1M,mcd,10⁻³ cd
-,P35,Hefner-Kerze,"Obsolete, non-legal unit of the power in Germany relating to DIN 1301-3:1979: 1 HK = 0,903 cd.",2.0,HK,"0,903 cd"
-,P36,international candle,"Obsolete, non-legal unit of the power in Germany relating to DIN 1301-3:1979: 1 HK = 1,019 cd.",2.0,IK,"1,019 cd"
-,P37,British thermal unit (international table) per square foot,Unit of the areal-related energy transmission according to the Imperial system of units.,2.0,BtuIT/ft²,"1,135 653 x 10⁴ J/m²"
-,P38,British thermal unit (thermochemical) per square foot,Unit of the areal-related energy transmission according to the Imperial system of units.,2.0,Btuth/ft²,"1,134 893 x 10⁴ J/m²"
-,P39,calorie (thermochemical) per square centimetre,Unit of the areal-related energy transmission according to the Imperial system of units.,2.0,calth/cm²,"4,184 x 10⁴ J/m²"
+,P35,Hefner-Kerze,"Obsolete, non-legal unit of the power in Germany relating to DIN 1301-3:1979: 1 HK = 0,903 cd.",2,HK,"0,903 cd"
+,P36,international candle,"Obsolete, non-legal unit of the power in Germany relating to DIN 1301-3:1979: 1 HK = 1,019 cd.",2,IK,"1,019 cd"
+,P37,British thermal unit (international table) per square foot,Unit of the areal-related energy transmission according to the Imperial system of units.,2,BtuIT/ft²,"1,135 653 x 10⁴ J/m²"
+,P38,British thermal unit (thermochemical) per square foot,Unit of the areal-related energy transmission according to the Imperial system of units.,2,Btuth/ft²,"1,134 893 x 10⁴ J/m²"
+,P39,calorie (thermochemical) per square centimetre,Unit of the areal-related energy transmission according to the Imperial system of units.,2,calth/cm²,"4,184 x 10⁴ J/m²"
 X,P4,four pack,,3.2,,
-,P40,langley,CGS (Centimetre-Gram-Second system) unit of the areal-related energy transmission (as a measure of the incident quantity of heat of solar radiation on the earth's surface).,2.0,Ly,"4,184 x 10⁴ J/m²"
+,P40,langley,CGS (Centimetre-Gram-Second system) unit of the areal-related energy transmission (as a measure of the incident quantity of heat of solar radiation on the earth's surface).,2,Ly,"4,184 x 10⁴ J/m²"
 ,P41,decade (logarithmic),"1 Dec := log2 10 ˜ 3,32 according to the logarithm for frequency range between f1 and f2, when f2/f1 = 10.",2,dec,dec
-,P42,pascal squared second,Unit of the set as a product of the power of derived SI unit pascal with exponent 2 and the SI base unit second.,1.0,Pa²·s,m⁻² x kg² x s⁻³
+,P42,pascal squared second,Unit of the set as a product of the power of derived SI unit pascal with exponent 2 and the SI base unit second.,1,Pa²·s,m⁻² x kg² x s⁻³
 ,P43,bel per metre,Unit bel divided by the SI base unit metre.,1M,B/m,B/m
-,P44,pound mole,Non SI-conforming unit of quantity of a substance relating that one pound mole of a chemical composition corresponds to the same number of pounds as the molecular weight of one molecule of this composition in atomic mass units.,2.0,lbmol,"453,592 4 mol"
-,P45,pound mole per second,Non SI-conforming unit of the power of the amount of substance non-SI compliant unit of the molar flux relating that a pound mole of a chemical composition the same number of pound corresponds like the molecular weight of a molecule of this composition in atomic mass units.,2.0,lbmol/s,"4,535 924 x 10² mol/s"
-,P46,pound mole per minute,Non SI-conforming unit of the power of the amount of substance non-SI compliant unit of the molar flux relating that a pound mole of a chemical composition the same number of pound corresponds like the molecular weight of a molecule of this composition in atomic mass units.,2.0,lbmol/h,"7,559 873 mol/s"
+,P44,pound mole,Non SI-conforming unit of quantity of a substance relating that one pound mole of a chemical composition corresponds to the same number of pounds as the molecular weight of one molecule of this composition in atomic mass units.,2,lbmol,"453,592 4 mol"
+,P45,pound mole per second,Non SI-conforming unit of the power of the amount of substance non-SI compliant unit of the molar flux relating that a pound mole of a chemical composition the same number of pound corresponds like the molecular weight of a molecule of this composition in atomic mass units.,2,lbmol/s,"4,535 924 x 10² mol/s"
+,P46,pound mole per minute,Non SI-conforming unit of the power of the amount of substance non-SI compliant unit of the molar flux relating that a pound mole of a chemical composition the same number of pound corresponds like the molecular weight of a molecule of this composition in atomic mass units.,2,lbmol/h,"7,559 873 mol/s"
 ,P47,kilomole per kilogram,1000-fold of the SI base unit mol divided by the SI base unit kilogram.,1M,kmol/kg,10³ mol/kg
-,P48,pound mole per pound,Non SI-conforming unit of the material molar flux divided by the avoirdupois pound for mass according to the avoirdupois unit system.,2.0,lbmol/lb,10³ mol/kg
+,P48,pound mole per pound,Non SI-conforming unit of the material molar flux divided by the avoirdupois pound for mass according to the avoirdupois unit system.,2,lbmol/lb,10³ mol/kg
 ,P49,newton square metre per ampere,Product of the derived SI unit newton and the power of SI base unit metre with exponent 2 divided by the SI base unit ampere.,1S,N·m²/A,m³ x kg x s⁻²  x A⁻¹
 ,P5,five pack,A unit of count defining the number of five-packs (five-pack: set of five items packaged together).,3.2,,
 ,P50,weber metre,Product of the derived SI unit weber and SI base unit metre.,1S,Wb·m,m³ x kg x s⁻²  x A⁻¹
 ,P51,mol per kilogram pascal,SI base unit mol divided by the product of the SI base unit kilogram and the derived SI unit pascal.,1S,(mol/kg)/Pa,m x kg⁻² x s² x mol
 ,P52,mol per cubic metre pascal,SI base unit mol divided by the product of the power from the SI base unit metre with exponent 3 and the derived SI unit pascal.,1S,(mol/m³)/Pa,m⁻² x kg⁻¹ x s² x mol
-,P53,unit pole,CGS (Centimetre-Gram-Second system) unit for magnetic flux of a magnetic pole (according to the interaction of identical poles of 1 dyn at a distance of a cm).,2.0,unit pole ,"1,256 637 x 10⁻⁷ Wb"
+,P53,unit pole,CGS (Centimetre-Gram-Second system) unit for magnetic flux of a magnetic pole (according to the interaction of identical poles of 1 dyn at a distance of a cm).,2,unit pole ,"1,256 637 x 10⁻⁷ Wb"
 ,P54,milligray per second,"0,001-fold of the derived SI unit gray divided by the SI base unit second.",1M,mGy/s,10⁻³ Gy/s
 ,P55,microgray per second,"0,000 001-fold of the derived SI unit gray divided by the SI base unit second.",1M,µGy/s,10⁻⁶ Gy/s
 ,P56,nanogray per second,"0,000 000 001-fold of the derived SI unit gray divided by the SI base unit second.",1M,nGy/s,10⁻⁹ Gy/s
@@ -1853,30 +1853,30 @@ X,P6,six pack,,3.2,,
 ,P62,milligray per hour,"0,001-fold of the derived SI unit gray divided by the unit hour.",1M,mGy/h,"2,777 78 × 10⁻⁷ Gy/s"
 ,P63,microgray per hour,"0,000 001-fold of the derived SI unit gray divided by the unit hour.",1M,µGy/h,"2,777 78 × 10⁻¹⁰ Gy/s"
 ,P64,nanogray per hour,"0,000 000 001-fold of the derived SI unit gray divided by the unit hour.",1M,nGy/h,"2,777 78 × 10⁻¹³ Gy/s"
-,P65,sievert per second,Derived SI unit sievert divided by the SI base unit second.,2.0,Sv/s,Sv/s
-,P66,millisievert per second,"0,001-fold of the derived SI unit sievert divided by the SI base unit second.",2.0,mSv/s,10⁻³ Sv/s
-,P67,microsievert per second,"0,000 001-fold of the derived SI unit sievert divided by the SI base unit second.",2.0,µSv/s,10⁻⁶ Sv/s
-,P68,nanosievert per second,"0,000 000 001-fold of the derived SI unit sievert divided by the SI base unit second.",2.0,nSv/s,10⁻⁹ Sv/s
-,P69,rem per second,"Unit for the equivalent tin rate relating to DIN 1301-3:1979: 1 rem/s = 0,01 J/(kg·s) = 1 Sv/s.",2.0,rem/s,10⁻² Sv/s
+,P65,sievert per second,Derived SI unit sievert divided by the SI base unit second.,2,Sv/s,Sv/s
+,P66,millisievert per second,"0,001-fold of the derived SI unit sievert divided by the SI base unit second.",2,mSv/s,10⁻³ Sv/s
+,P67,microsievert per second,"0,000 001-fold of the derived SI unit sievert divided by the SI base unit second.",2,µSv/s,10⁻⁶ Sv/s
+,P68,nanosievert per second,"0,000 000 001-fold of the derived SI unit sievert divided by the SI base unit second.",2,nSv/s,10⁻⁹ Sv/s
+,P69,rem per second,"Unit for the equivalent tin rate relating to DIN 1301-3:1979: 1 rem/s = 0,01 J/(kg·s) = 1 Sv/s.",2,rem/s,10⁻² Sv/s
 X,P7,seven pack,,3.2,,
-,P70,sievert per hour,Derived SI unit sievert divided by the unit hour.,2.0,Sv/h,"2,777 78 × 10⁻⁴ Sv/s"
-,P71,millisievert per hour,"0,001-fold of the derived SI unit sievert divided by the unit hour.",2.0,mSv/h,"0,277 777 778 × 10⁻⁷ Sv/s"
-,P72,microsievert per hour,"0,000 001-fold of the derived SI unit sievert divided by the unit hour.",2.0,µSv/h,"0,277 777 778 × 10⁻¹⁰ Sv/s"
-,P73,nanosievert per hour,"0,000 000 001-fold of the derived SI unit sievert divided by the unit hour.",2.0,nSv/h,"0,277 777 778 × 10⁻¹³ Sv/s"
-,P74,sievert per minute,Derived SI unit sievert divided by the unit minute.,2.0,Sv/min,"0,016 666 Sv/s"
-,P75,millisievert per minute,"0,001-fold of the derived SI unit sievert divided by the unit minute.",2.0,mSv/min,"1,666 666 667 × 10⁻⁵ Sv/s"
-,P76,microsievert per minute,"0,000 001-fold of the derived SI unit sievert divided by the unit minute.",2.0,µSv/min,"1,666 666 667 × 10⁻⁸ Sv/s"
-,P77,nanosievert per minute,"0,000 000 001-fold of the derived SI unit sievert divided by the unit minute.",2.0,nSv/min,"1,666 666 667 × 10⁻¹¹ Sv/s"
-,P78,reciprocal square inch,Complement of the power of the unit inch according to the Anglo-American and Imperial system of units by exponent 2.,2.0,1/in²,"1,550 003 x 10³ m⁻²"
-,P79,pascal square metre per kilogram,"Unit of the burst index as derived unit for pressure pascal related to the substance, represented as a quotient from the SI base unit kilogram divided by the power of the SI base unit metre by exponent 2.",1.0,Pa/(kg/m²),m/s²
+,P70,sievert per hour,Derived SI unit sievert divided by the unit hour.,2,Sv/h,"2,777 78 × 10⁻⁴ Sv/s"
+,P71,millisievert per hour,"0,001-fold of the derived SI unit sievert divided by the unit hour.",2,mSv/h,"0,277 777 778 × 10⁻⁷ Sv/s"
+,P72,microsievert per hour,"0,000 001-fold of the derived SI unit sievert divided by the unit hour.",2,µSv/h,"0,277 777 778 × 10⁻¹⁰ Sv/s"
+,P73,nanosievert per hour,"0,000 000 001-fold of the derived SI unit sievert divided by the unit hour.",2,nSv/h,"0,277 777 778 × 10⁻¹³ Sv/s"
+,P74,sievert per minute,Derived SI unit sievert divided by the unit minute.,2,Sv/min,"0,016 666 Sv/s"
+,P75,millisievert per minute,"0,001-fold of the derived SI unit sievert divided by the unit minute.",2,mSv/min,"1,666 666 667 × 10⁻⁵ Sv/s"
+,P76,microsievert per minute,"0,000 001-fold of the derived SI unit sievert divided by the unit minute.",2,µSv/min,"1,666 666 667 × 10⁻⁸ Sv/s"
+,P77,nanosievert per minute,"0,000 000 001-fold of the derived SI unit sievert divided by the unit minute.",2,nSv/min,"1,666 666 667 × 10⁻¹¹ Sv/s"
+,P78,reciprocal square inch,Complement of the power of the unit inch according to the Anglo-American and Imperial system of units by exponent 2.,2,1/in²,"1,550 003 x 10³ m⁻²"
+,P79,pascal square metre per kilogram,"Unit of the burst index as derived unit for pressure pascal related to the substance, represented as a quotient from the SI base unit kilogram divided by the power of the SI base unit metre by exponent 2.",1,Pa/(kg/m²),m/s²
 X,P8,eight pack,,3.2,,
 ,P80,millipascal per metre,"0,001-fold of the derived SI unit pascal divided by the SI base unit metre.",1M,mPa/m,10⁻³ kg/(m² x s²)
 ,P81,kilopascal per metre,1000-fold of the derived SI unit pascal divided by the SI base unit metre.,1M,kPa/m,10³ kg/(m² x s²)
 ,P82,hectopascal per metre,100-fold of the derived SI unit pascal divided by the SI base unit metre.,1M,hPa/m,10² kg/(m² x s²)
-,P83,standard atmosphere per metre,Outdated unit of the pressure divided by the SI base unit metre.,2.0,Atm/m,"1,013 25 x 10⁵ kg/(m² x s²)"
-,P84,technical atmosphere per metre,Obsolete and non-legal unit of the pressure which is generated by a 10 metre water column divided by the SI base unit metre.,2.0,at/m,"9,806 65 x 10⁴  kg/(m² x s²)"
-,P85,torr per metre,CGS (Centimetre-Gram-Second system) unit of the pressure divided by the SI base unit metre.,2.0,Torr/m,"1,333 224 x 10² kg/(m² x s²)"
-,P86,psi per inch,Compound unit for pressure (pound-force according to the Anglo-American unit system divided by the power of the unit inch according to the Anglo-American and Imperial system of units with the exponent 2) divided by the unit inch according to the Anglo-American and Imperial system of units .,2.0,psi/in,"2,714 471 x 10⁵ kg/(m² x s²)"
+,P83,standard atmosphere per metre,Outdated unit of the pressure divided by the SI base unit metre.,2,Atm/m,"1,013 25 x 10⁵ kg/(m² x s²)"
+,P84,technical atmosphere per metre,Obsolete and non-legal unit of the pressure which is generated by a 10 metre water column divided by the SI base unit metre.,2,at/m,"9,806 65 x 10⁴  kg/(m² x s²)"
+,P85,torr per metre,CGS (Centimetre-Gram-Second system) unit of the pressure divided by the SI base unit metre.,2,Torr/m,"1,333 224 x 10² kg/(m² x s²)"
+,P86,psi per inch,Compound unit for pressure (pound-force according to the Anglo-American unit system divided by the power of the unit inch according to the Anglo-American and Imperial system of units with the exponent 2) divided by the unit inch according to the Anglo-American and Imperial system of units .,2,psi/in,"2,714 471 x 10⁵ kg/(m² x s²)"
 ,P87,cubic metre per second square metre,Unit of volume flow cubic meters by second related to the transmission surface in square metres.,1M,(m³/s)/m²,m/s
 ,P88,rhe,Non SI-conforming unit of fluidity of dynamic viscosity.,3.5,rhe,10 m x kg⁻¹ x s
 ,P89,pound-force foot per inch,Unit for length-related rotational moment according to the Anglo-American and Imperial system of units.,3.5,lbf·ft/in,"53,378 66 m x kg / s²"
@@ -1947,13 +1947,13 @@ X,PZ,peck dry (UK),,3.5,,
 ,Q34,nanolitre,,1S,nl,10-12 m3
 ,Q35,megawatts per minute,A unit of power defining the total amount of bulk energy transferred or consumer per minute.,1M,MW/min,1.667 × 104 W/s
 ,Q36,square metre per cubic metre,A unit of the amount of surface area per unit volume of an object or collection of objects.,3.1,m2/m3,1 m2/m3
-,Q37,Standard cubic metre per day,Standard cubic metre (temperature 15°C and pressure 1013.25 millibars ) per day,2.0,,1.15741 × 10-5 m3/s
-,Q38,Standard cubic metre per hour,Standard cubic metre (temperature 15°C and pressure 1013.25 millibars ) per hour,2.0,,2.77778 × 10-4 m3/s
-,Q39,Normalized cubic metre per day,Normalized cubic metre (temperature 0°C and pressure 1013.25 millibars ) per day,2.0,,1.15741 × 10-5 m3/s
-,Q40,Normalized cubic metre per hour,Normalized cubic metre (temperature 0°C and pressure 1013.25 millibars ) per hour,2.0,,2.77778 × 10-4 m3/s
-,Q41,Joule per normalised cubic metre,Joule per normalised cubic metre (temperature 0°C and pressure 1013.25 millibars).,2.0,,
-,Q42,Joule per standard cubic metre,Joule per standard cubic metre (temperature 15°C and pressure 1013.25 millibars).,2.0,,
-¦,MNJ,Mega Joule per Normalised cubic Metre,Energy in Mega Joules per normalised cubic metre for gas (temperature 0°C and pressure 101325 millibars),2.0,MJ/m³,
+,Q37,Standard cubic metre per day,Standard cubic metre (temperature 15°C and pressure 1013.25 millibars ) per day,2,,1.15741 × 10-5 m3/s
+,Q38,Standard cubic metre per hour,Standard cubic metre (temperature 15°C and pressure 1013.25 millibars ) per hour,2,,2.77778 × 10-4 m3/s
+,Q39,Normalized cubic metre per day,Normalized cubic metre (temperature 0°C and pressure 1013.25 millibars ) per day,2,,1.15741 × 10-5 m3/s
+,Q40,Normalized cubic metre per hour,Normalized cubic metre (temperature 0°C and pressure 1013.25 millibars ) per hour,2,,2.77778 × 10-4 m3/s
+,Q41,Joule per normalised cubic metre,Joule per normalised cubic metre (temperature 0°C and pressure 1013.25 millibars).,2,,
+,Q42,Joule per standard cubic metre,Joule per standard cubic metre (temperature 15°C and pressure 1013.25 millibars).,2,,
+¦,MNJ,Mega Joule per Normalised cubic Metre,Energy in Mega Joules per normalised cubic metre for gas (temperature 0°C and pressure 101325 millibars),2,MJ/m³,
 ,Q3,meal,A unit of count defining the number of meals (meal: an amount of food to be eaten on a single occasion).,3.9,,
 ,QA,page - facsimile,A unit of count defining the number of facsimile pages.,3.5,,
 ,QAN,quarter (of a year),A unit of time defining the number of quarters (3 months).,3.8,,

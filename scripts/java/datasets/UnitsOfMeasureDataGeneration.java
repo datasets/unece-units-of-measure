@@ -22,10 +22,12 @@ import org.apache.commons.lang3.StringUtils;
 import org.apache.poi.openxml4j.opc.internal.FileHelper;
 import org.apache.poi.ss.format.CellTextFormatter;
 import org.apache.poi.ss.usermodel.Cell;
+import org.apache.poi.ss.usermodel.CellType;
 import org.apache.poi.ss.usermodel.Row;
 import org.apache.poi.ss.usermodel.Row.MissingCellPolicy;
 import org.apache.poi.ss.usermodel.Sheet;
 import org.apache.poi.ss.usermodel.Workbook;
+import org.apache.poi.ss.util.NumberToTextConverter;
 import org.apache.poi.xssf.usermodel.XSSFWorkbookFactory;
 
 public class UnitsOfMeasureDataGeneration {
@@ -135,7 +137,10 @@ public class UnitsOfMeasureDataGeneration {
 
     private String readCellValue(Row row, int cellNum) {
         Cell cell = row.getCell(cellNum, MissingCellPolicy.CREATE_NULL_AS_BLANK);
-        String cellValue = STRING_CELL_TEXT_FORMATTER.simpleFormat(cell);
+        // Number cells print as in the workbook: level 2, not "2.0", so it matches data/levels.csv
+        String cellValue = cell.getCellType() == CellType.NUMERIC
+            ? NumberToTextConverter.toText(cell.getNumericCellValue())
+            : STRING_CELL_TEXT_FORMATTER.simpleFormat(cell);
         String cellValueWithoutNewlines = cellValue.replaceAll("\\R", ",");
         return cellValueWithoutNewlines;
     }
