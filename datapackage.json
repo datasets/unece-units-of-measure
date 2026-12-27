@@ -90,7 +90,7 @@
     {
       "name": "length-units",
       "title": "The UN has a trade code for the light year, and one for a length smaller than an atom",
-      "description": "Ten of the UN's official length units, with their codes, on a scale where each step is a million times longer than the last.",
+      "description": "Ten of the UN's official length units, with their codes, from a trillionth of a metre and below to a trillion metres and beyond.",
       "resources": [
         "units-of-measure"
       ],
