@@ -88,77 +88,151 @@
   },
   "views": [
     {
-      "name": "status-markers",
-      "title": "380 of 2,136 UNECE unit codes carry a D or X status marker",
-      "description": "Unit-of-measure codes in UNECE Recommendation 20 (2021, Revision 17) by the status marker kept from the source workbook. One row carries an unrecognised marker.",
+      "name": "length-units",
+      "title": "The UN has a trade code for the light year, and one for a length smaller than an atom",
+      "description": "Ten of the UN's official length units, with their codes, on a scale where each step is a million times longer than the last.",
       "resources": [
         "units-of-measure"
       ],
       "specType": "vega-lite",
       "spec": {
         "width": "container",
-        "height": 200,
+        "height": 360,
         "transform": [
           {
-            "calculate": "datum.Status == 'X' ? 'X marker' : datum.Status == 'D' ? 'D marker' : datum.Status == '' ? 'No marker' : 'Other'",
-            "as": "marker"
+            "filter": "indexof(['A71', 'A11', '4H', 'INH', 'AK', 'M50', 'NMI', 'A12', 'B57', 'C63'], datum.CommonCode) >= 0"
           },
           {
-            "aggregate": [
-              {
-                "op": "count",
-                "as": "n"
-              }
-            ],
-            "groupby": [
-              "marker"
-            ]
+            "calculate": "replace(replace(datum.ConversionFactor, regexp('[^0-9,x×m⁻⁰¹²³⁴-⁹]','g'), ''), ',', '.')",
+            "as": "n"
+          },
+          {
+            "calculate": "max(indexof(datum.n, '10⁻'), indexof(datum.n, '10¹'), indexof(datum.n, '10²'), indexof(datum.n, '10³'), indexof(datum.n, '10⁴'), indexof(datum.n, '10⁵'), indexof(datum.n, '10⁶'), indexof(datum.n, '10⁷'), indexof(datum.n, '10⁸'), indexof(datum.n, '10⁹'))",
+            "as": "pos"
+          },
+          {
+            "calculate": "datum.pos < 0 ? replace(datum.n, 'm', '') : replace(replace(substring(datum.n, 0, datum.pos), 'x', ''), '×', '')",
+            "as": "mant"
+          },
+          {
+            "calculate": "datum.pos < 0 ? '0' : replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(replace(substring(datum.n, datum.pos + 2, length(datum.n) - 1), '⁻', '-'), regexp('⁰','g'), '0'), regexp('¹','g'), '1'), regexp('²','g'), '2'), regexp('³','g'), '3'), regexp('⁴','g'), '4'), regexp('⁵','g'), '5'), regexp('⁶','g'), '6'), regexp('⁷','g'), '7'), regexp('⁸','g'), '8'), regexp('⁹','g'), '9')",
+            "as": "ex"
+          },
+          {
+            "calculate": "log(datum.mant == '' ? 1 : toNumber(datum.mant)) / LN10 + toNumber(datum.ex)",
+            "as": "lg"
+          },
+          {
+            "calculate": "({'A71': 'Femtometre', 'A11': 'Angstrom', '4H': 'Micron', 'INH': 'Inch', 'AK': 'Fathom', 'M50': 'Furlong', 'NMI': 'Nautical mile', 'A12': 'Earth to Sun (AU)', 'B57': 'Light year', 'C63': 'Parsec'})[datum.CommonCode] + ', ' + datum.CommonCode",
+            "as": "unit"
           }
         ],
-        "encoding": {
-          "y": {
-            "field": "marker",
-            "type": "nominal",
-            "sort": [
-              "No marker",
-              "X marker",
-              "D marker",
-              "Other"
-            ],
-            "axis": {
-              "title": null
-            }
-          },
-          "x": {
-            "field": "n",
-            "type": "quantitative",
-            "axis": {
-              "title": "Unit codes"
-            }
-          }
-        },
         "layer": [
           {
             "mark": {
               "type": "bar",
-              "color": "#b45309"
+              "height": 5
+            },
+            "encoding": {
+              "y": {
+                "field": "unit",
+                "type": "nominal",
+                "sort": {
+                  "field": "lg",
+                  "op": "min"
+                },
+                "axis": {
+                  "title": null,
+                  "ticks": false,
+                  "domain": false,
+                  "labelFontSize": 13,
+                  "labelLimit": 300
+                }
+              },
+              "x": {
+                "field": "lg",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    -16,
+                    18
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": null,
+                  "values": [
+                    -12,
+                    0,
+                    12
+                  ],
+                  "labelExpr": "datum.value == 0 ? '1 metre' : datum.value < 0 ? 'a trillionth' : 'a trillion'",
+                  "grid": true
+                }
+              },
+              "color": {
+                "condition": {
+                  "test": "datum.CommonCode == 'B57' || datum.CommonCode == 'A71'",
+                  "value": "#f97316"
+                },
+                "value": "#9ca3af"
+              }
             }
           },
           {
             "mark": {
-              "type": "text",
-              "align": "left",
-              "dx": 4
+              "type": "circle",
+              "size": 130,
+              "opacity": 1
             },
             "encoding": {
-              "text": {
-                "field": "n",
-                "type": "quantitative",
-                "format": ","
-              }
+              "y": {
+                "field": "unit",
+                "type": "nominal",
+                "sort": {
+                  "field": "lg",
+                  "op": "min"
+                }
+              },
+              "x": {
+                "field": "lg",
+                "type": "quantitative"
+              },
+              "color": {
+                "condition": {
+                  "test": "datum.CommonCode == 'B57' || datum.CommonCode == 'A71'",
+                  "value": "#f97316"
+                },
+                "value": "#9ca3af"
+              },
+              "tooltip": [
+                {
+                  "field": "Name",
+                  "type": "nominal"
+                },
+                {
+                  "field": "CommonCode",
+                  "type": "nominal",
+                  "title": "Code"
+                },
+                {
+                  "field": "ConversionFactor",
+                  "type": "nominal",
+                  "title": "Length"
+                }
+              ]
             }
           }
-        ]
+        ],
+        "config": {
+          "axis": {
+            "labelFontSize": 12,
+            "titleFontSize": 12
+          },
+          "view": {
+            "stroke": null
+          }
+        }
       }
     }
   ]
