@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/unece-units-of-measure"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-Unit codes, names, categories, symbols and conversion factors from UNECE Recommendation 20, Revision 17 (2021).
+There is an official trade code for the light year, B57, just as there is for the kilogram and the dozen. Unit codes, names, categories, symbols and conversion factors from UNECE Recommendation 20, Revision 17 (2021).
 
 This is a frozen snapshot and is no longer updated automatically: it is generated from a committed copy of UNECE Recommendation 20 (Revision 17, 2021), so a new revision needs a manual download.
 
